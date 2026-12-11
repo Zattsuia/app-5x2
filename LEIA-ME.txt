@@ -1,0 +1,21 @@
+ESCALA 5:2 - APLICATIVO PARA CELULAR (PWA)
+
+Este pacote funciona sem internet depois de instalado.
+O celular só instala um aplicativo assim quando os arquivos estão em um endereço
+https. Escolha UMA das opções:
+
+OPÇÃO 1 - Netlify Drop (mais fácil, grátis)
+1. No computador, abra https://app.netlify.com/drop
+2. Arraste a PASTA com estes arquivos (extraia o .zip antes).
+3. Você recebe um link https. Abra-o no celular.
+
+OPÇÃO 2 - GitHub Pages
+1. Crie um repositório e envie todos os arquivos desta pasta.
+2. Em Settings > Pages, ative a publicação pela branch principal.
+
+COMO INSTALAR NO CELULAR
+- Android (Chrome): abra o link > menu (3 pontos) > "Instalar aplicativo".
+- iPhone (Safari): abra o link > Compartilhar > "Adicionar à Tela de Início".
+
+Depois de aberto uma vez com internet, o app abre offline. As cores e edições
+ficam salvas no próprio aparelho.
