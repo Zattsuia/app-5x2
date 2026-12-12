@@ -1,7 +1,8 @@
 {
   "name": "Escala 5:2",
   "short_name": "Escala 5:2",
-  "description": "Calendário de folgas da escala 5:2, por letra, funciona sem internet.",
+  "id": "./index.html",
+  "description": "Calendário de folgas da escala 5:2, por letra, com férias, turnos e música. Funciona sem internet.",
   "lang": "pt-BR",
   "start_url": "./index.html",
   "scope": "./",
@@ -9,24 +10,10 @@
   "orientation": "portrait",
   "background_color": "#f4f5f9",
   "theme_color": "#6c5ce7",
+  "categories": ["productivity","lifestyle"],
   "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icon-maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ]
 }
